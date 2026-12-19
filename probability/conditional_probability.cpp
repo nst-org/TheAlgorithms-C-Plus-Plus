@@ -49,10 +49,10 @@ namespace conditional_probability {
  * p_intersect is not in [0, p_given]
  */
 double conditional_compute(double p_intersect, double p_given) {
-    if (p_given <= 0.0 || p_given > 1.0) {
+    if (!(p_given > 0.0 && p_given <= 1.0)) {
         throw std::invalid_argument("The given probability must be in (0, 1].");
     }
-    if (p_intersect < 0.0 || p_intersect > p_given) {
+    if (!(p_intersect >= 0.0 && p_intersect <= p_given)) {
         throw std::invalid_argument(
             "P(intersection) must be between 0 and the given probability.");
     }
