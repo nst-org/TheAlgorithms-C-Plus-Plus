@@ -1,9 +1,4 @@
-# This file configures the build process for data structure operations.
-# It automatically finds all C++ source files in this directory
-# and creates a separate executable for each file.
-# Developers and students can use it to build and run individual
-# programs using CMake without compiling each file manually.
-# The executables are installed in bin/operations_on_datastructures.# If necessary, use the RELATIVE flag, otherwise each source file may be listed
+# If necessary, use the RELATIVE flag, otherwise each source file may be listed
 # with full pathname. RELATIVE may makes it easier to extract an executable name
 # automatically.
 file( GLOB APP_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} *.cpp )
