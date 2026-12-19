@@ -139,6 +139,11 @@ int main() {
     int u = int(), v = int();
     while (edges--) {
         std::cin >> u >> v;
+        if (u < 1 || u > vertices || v < 1 || v > vertices) {
+            std::cerr << "Invalid edge: vertices must be between 1 and "
+                      << vertices << std::endl;
+            return 1;
+        }
         graph::addEdge(&adj, u, v);
     }
 
