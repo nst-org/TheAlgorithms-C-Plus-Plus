@@ -6,14 +6,12 @@
  *
  * ### Algorithm
  *
- *  * Sublist search is used to detect a presence of one list in another list.
- *  * Suppose we have a single-node list (let's say the first list), and we
- *  want to ensure that the list is present in another list (let's say the
- * second list), then we can perform the sublist search to find it.
+ *  * Sublist search checks whether one linked list appears consecutively
+ *  inside another linked list, without skipping any nodes.
  *
- *  * For instance, the first list contains these elements: 23 -> 30 -> 41,
- *  and the second list contains these elements: 10 -> 15 -> 23 -> 30 -> 41
- *  -> 49. At a glance, we see that the first list presents in the second list.
+ *  * For example, consider the main list: 2 -> 5 -> 6 -> 7 -> 8.
+ *  The sublist 6 -> 7 is found, but 6 -> 8 is not found because
+ *  the node containing 7 appears between them.
  *
  * ### Working
  *
