@@ -62,7 +62,11 @@ size_t otherHashFxn(int key) {
 
 /**
  * @brief Performs double hashing to resolve collisions
- *
+  *
+ * Example: Suppose the table size is 10, the initial index is 3,
+ * and the second hash gives a step size of 4.
+ * If index 3 is occupied, the next index is (3 + 4) % 10 = 7.
+ * If index 7 is also occupied, the next index is (7 + 4) % 10 = 1.
  * @param key key value to apply double-hash on
  * @param searching `true` to check for conflicts
  * @return Index of key when found
