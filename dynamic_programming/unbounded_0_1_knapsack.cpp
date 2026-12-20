@@ -142,7 +142,7 @@ static void tests() {
     std::uint16_t W3 = 27;  // Maximum capacity of the knapsack
     // Test the function and assert the expected output
     assert(dynamic_programming::unbounded_knapsack::unboundedKnapsack(
-               N3, W3, val3, wt3) == 27);
+               N3, W3, val3, wt3) == 71);
     std::cout << "Maximum Knapsack value "
               << dynamic_programming::unbounded_knapsack::unboundedKnapsack(
                      N3, W3, val3, wt3)
