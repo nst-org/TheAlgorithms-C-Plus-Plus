@@ -85,11 +85,13 @@ class list {
  public:
     /**
      * List constructor. Initializes the first and last link.
+     * `first` acts as a dummy sentinel node before the real head (`first->succ()`),
+     * while `last == nullptr` indicates that the list is currently empty.
      */
     list() {
-        // Initialize the first link
+        // Initialize the dummy sentinel node
         first = std::make_shared<link>();
-        // Initialize the last link with the first link
+        // Empty list: no real elements yet, so `last` is nullptr
         last = nullptr;
     }
 
