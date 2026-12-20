@@ -9,7 +9,8 @@
  * functions that was designed by the
  * [NSA](https://en.wikipedia.org/wiki/National_Security_Agency) and first
  * published in 2001. SHA-256 is a part of the SHA-2 family. SHA-256 is widely
- * used for authenticating software packages and secure password hashing.
+ * used to check software packages. Because SHA-256 is fast, it should not be
+ * used by itself to store passwords.
  */
 
 #include <array>     /// For std::array
