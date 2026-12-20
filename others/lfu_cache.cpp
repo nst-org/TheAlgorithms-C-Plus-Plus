@@ -158,7 +158,8 @@ class LFUCache {
             return;
         }
 
-        // remove the last node in the linked list
+        // The tail is the least recently used node among nodes
+        // with the same frequency, so it is removed first.
         CacheNode<K, V> *temp = p.second;
         p.second = temp->prev;
         p.second->next = nullptr;
