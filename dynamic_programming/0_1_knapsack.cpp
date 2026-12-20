@@ -25,6 +25,7 @@
 #include <array>
 #include <cassert>
 #include <iostream>
+#include <stdexcept>
 #include <vector>
 
 /**
@@ -50,6 +51,9 @@ namespace knapsack {
 template <size_t n>
 int maxKnapsackValue(const int capacity, const std::array<int, n> &weight,
                      const std::array<int, n> &value) {
+    if (capacity < 0) {
+        throw std::invalid_argument("capacity must be non-negative");
+    }
     std::vector<std::vector<int> > maxValue(n + 1,
                                             std::vector<int>(capacity + 1, 0));
     // outer loop will select no of items allowed
